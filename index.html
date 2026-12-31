@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eee2cf">
+  <title>Une lettre pour toi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="floating-garden" aria-hidden="true">
+    <svg class="bg-tulip tulip-a" viewBox="0 0 100 230"><path class="stem" d="M51 218 C48 170 58 115 48 60"/><path class="leaf-shape" d="M49 165 C12 153 5 122 9 104 C34 112 52 132 49 165Z"/><path class="leaf-shape" d="M52 190 C78 153 95 158 96 141 C69 140 53 160 52 190Z"/><path class="petal-shape" d="M25 62 C18 37 26 12 42 8 C49 20 51 35 50 52 C53 29 62 10 76 9 C88 25 83 48 72 64 C62 77 38 79 25 62Z"/><path class="petal-inner" d="M42 12 C48 29 50 45 50 62 C56 40 65 20 75 12"/></svg>
+    <svg class="bg-tulip tulip-b" viewBox="0 0 100 230"><path class="stem" d="M48 218 C55 165 43 115 52 60"/><path class="leaf-shape" d="M51 169 C82 146 94 119 87 101 C62 115 48 139 51 169Z"/><path class="leaf-shape" d="M48 190 C18 161 5 166 4 146 C31 142 47 164 48 190Z"/><path class="petal-shape red" d="M25 62 C18 37 26 12 42 8 C49 20 51 35 50 52 C53 29 62 10 76 9 C88 25 83 48 72 64 C62 77 38 79 25 62Z"/><path class="petal-inner red-inner" d="M42 12 C48 29 50 45 50 62 C56 40 65 20 75 12"/></svg>
+    <svg class="bg-tulip tulip-c" viewBox="0 0 100 230"><path class="stem" d="M51 218 C44 168 57 113 48 60"/><path class="leaf-shape" d="M48 170 C17 149 7 125 12 108 C37 117 52 140 48 170Z"/><path class="petal-shape" d="M25 62 C18 37 26 12 42 8 C49 20 51 35 50 52 C53 29 62 10 76 9 C88 25 83 48 72 64 C62 77 38 79 25 62Z"/><path class="petal-inner" d="M42 12 C48 29 50 45 50 62 C56 40 65 20 75 12"/></svg>
+  </div>
+  <main class="scene">
+    <p class="eyebrow">31 décembre</p>
+    <h1>Pour une personne <em>spéciale</em></h1>
+    <p class="intro"></p>
+
+    <section class="desk" aria-label="Une lettre ancienne à ouvrir">
+      <div class="postcard">
+        <div class="postmark">PAR AVION<br><span>✦</span><br>31 · XII</div>
+        <div class="postcard-label">CARTE POSTALE</div>
+        <div class="postcard-script">À quelqu'un qui rend<br>les jours plus beaux…</div>
+        <div class="postcard-line"></div>
+      </div>
+      <div class="leaf leaf-one"></div><div class="leaf leaf-two"></div>
+      <div class="flower"><span></span></div>
+      <div class="tulip tulip-pink"><i></i><b></b></div>
+      <div class="tulip tulip-red"><i></i><b></b></div>
+      <div class="tiny-bloom bloom-one">✿</div>
+      <div class="tiny-bloom bloom-two">✿</div>
+      <div class="envelope-wrap" id="envelopeWrap">
+        <div class="envelope" id="envelope">
+          <div class="env-back"></div>
+          <div class="letter-peek"><span>Pour Louay,</span><small>avec toute mon affection…</small></div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+          <button class="seal" id="openBtn" aria-label="Ouvrir la lettre">♥</button>
+        </div>
+      </div>
+    </section>
+
+    <p class="hint" id="hint">Appuie sur le petit cœur pour découvrir ta lettre</p>
+
+    <section class="letter-modal" id="letterModal" aria-hidden="true">
+      <div class="letter-paper">
+        <button class="close" id="closeBtn" aria-label="Fermer">×</button>
+      <div class="letter-top">POUR LOUAY</div>
+        <div class="date">31 décembre 2026</div>
+        <div class="salutation" id="salutation">Louay,</div>
+        <div class="message" id="message"> Louay ana earfa wakha ngol elik li glt maghadich n3tik h99ek,t9der tgol ana drt chi haja ela 9blk ms ay haja drtha 9lila hit nta vraiment 2insan tstahl kol khir f had dnya, nbghik tkon dima ferhan w ykon had l3am khir elik hit 9elbk zwen w li ma3rfk khsrek saraha ,tfker dima ana meak f lkhayba 9bel zwena ,zwena ta ila makntch au moins ghan3rfek bikhir w hyatk ghada mzyan , kantmna t3ref bli kayna 2isnana kad3i meak ta hia w ghat9aha meak f ay w9ita,nta 2insan makaynch bhalk wlh tfkerha dima w matkhli ta haja t9l9ek ,lah ihfdk mn ay haja khayba w kantmna had l3am ydkhel b lferha li 3mrha tfar9k ,kima glt lik akhir haja knt ghandirha hia nti9 f chi wahd mn be3d khososan mn meknes ms te9t fik w yarbi matji ta haja dye3 hadchi wakha kima glti kolchi endo 7el ms ana glt lik ghat3ani meaya chwiya hh ,akhir haja ghangolha lik hia lah ikhlik liya dima  </div>
+        <div class="signature">Maryam <span>♥</span></div>
+        <div class="paper-footer">Bghit nchofk dima ferhan <span class="footer-heart">♡</span></div>
+      </div>
+    </section>
+
+    <footer><span>2026</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
